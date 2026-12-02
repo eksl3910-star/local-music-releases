@@ -1,2 +1,26 @@
-# local-music-releases
-Signed Windows releases for Local Music; no account data or music.
+# Local Music
+
+Windows 10/11 64비트용 프로그램입니다. Apple 공식 웹 화면에서 음악을 선택해 사용합니다.
+
+[최신 설치 파일 다운로드](https://github.com/eksl3910-star/local-music-releases/releases/latest/download/LocalMusic6-Setup.exe)
+
+## 설치와 로그인
+
+설치 파일 하나를 실행하면 됩니다. WebView2가 없으면 Microsoft 공식 도구로 다운로드·설치합니다. 인터넷 연결이 필요합니다. Apple 로그인은 앱 안의 Apple 공식 화면에서 직접 진행하세요.
+
+배포 파일에는 사용자 로그인, 브라우저 프로필, 내려받은 음악, 업데이트 개인 키가 포함되지 않습니다. 다른 PC에서는 Apple에 새로 로그인해야 합니다.
+
+## 자동 업데이트
+
+새 설치에서 엔진과 앱 전체 자동 업데이트가 기본으로 켜집니다. 앱이 실행 중일 때 하루 한 번 확인합니다.
+
+- 엔진: PyPI에서 호환되는 Gamdl 버전을 확인합니다.
+- 앱 전체: 이 저장소의 서명된 배포 정보를 확인합니다. 새 설치 파일의 서명·버전·SHA-256을 검증한 뒤, 앱 종료 시 같은 폴더에 적용합니다.
+- 기존 로그인·음악과 사용자가 직접 꺼 둔 업데이트 설정은 보존합니다.
+- 업데이트 서버에는 IP와 앱 버전 등 일반 요청 정보가 전달됩니다. Apple 로그인 정보나 음악은 업데이트 요청에 포함하지 않습니다.
+
+새 버전은 개발자가 배포해야 자동으로 받을 수 있습니다. 앱이 스스로 코드를 작성하는 기능은 아닙니다.
+
+## 소스와 고지
+
+직접 작성한 코드, 포함 엔진과 라이브러리의 소스·라이선스 안내는 설치 폴더의 `source`, `licenses`, `README.md`에 있습니다. 직접 작성한 코드는 GPL-3.0-or-later로 제공합니다. Apple의 공식 제품은 아닙니다.
